@@ -65,3 +65,6 @@ La méthode `AddBasicConfig` permet de lui donner les différents paramètres à
 Il y a exemple d'implémentation de cette extension dans [la classe `xPLDevCfg` de xPLLib](https://github.com/FragJage/xPLLib/blob/master/src/xPLDevCfg.cpp).
 
 ## AdvanceConfig
+
+# Classe xPLDevCfg
+La classe `xPLDevCfg` est une classe qui hérite de `xPLDevise` et implémente l'extension `BasicConfig` afin de paramétrer des informations liées au protocole xPL et des informations de déboggage.
