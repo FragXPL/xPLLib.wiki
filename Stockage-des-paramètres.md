@@ -1,4 +1,4 @@
-Les extensions BasicConfig et AdvanceConfig permettent de configurer l'application xPL. Elles se chargent aussi de sauvegarder ces éléments de configuration sur le disque.
+Les extensions BasicConfig et AdvanceConfig permettent de configurer l'application xPL. Elles se chargent aussi de sauvegarder ces éléments de configuration sur le disque. Pour plus d'informations sur ces extensions consulter la section Extensions prédéfinies du [wiki de la librairie xPLLib](https://github.com/FragJage/xPLLib/wiki).
 ## Nom du fichier de configuration
 Le fichier de configuration est stocké dans le dossier personnel de l'utilisateur, dans un sous-dossier avec un . et le nom du vendeur du module. Le nom du fichier prend le nom du module xPL. L'extension est ini ou conf suivant le système d'exploitation.
 
