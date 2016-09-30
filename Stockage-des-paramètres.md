@@ -1,4 +1,13 @@
-# Stockage des paramètres
-Les paramètres sont stockés dans un fichier...
+Les extensions BasicConfig et AdvanceConfig permettent de configurer l'application xPL. Elles se chargent aussi de sauvegarder ces éléments de configuration sur le disque.
+## Nom du fichier de configuration
+Le fichier de configuration est stocké dans le dossier personnel de l'utilisateur, dans un sous-dossier avec un . et le nom du vendeur du module. Le nom du fichier prend le nom du module xPL. L'extension est ini ou conf suivant le système d'exploitation.
+
+Par exemple, le fichier de configuation pour le module `fragxpl-chrono.default` démarré par l'utilisateur `lambda` sera
+* `C:\User\lambda\.fragxpl\chrono.ini` sous Windows
+* `/home/lambda/.fragxpl\chrono.conf` sous linux
+
 ## Extension BasicConfig
+
 ## Extension AdvanceConfig
+
+## Classe xPLDevCfg
