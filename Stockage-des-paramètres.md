@@ -29,7 +29,7 @@ Exemple :
 
 ## Classe xPLDevCfg
 
-La classe xPLDevCfg hérite de la
+La classe xPLDevCfg utilise l'extension BasicConfig pour paramétrer 
     AddBasicConfig("newconf", ConfigItem::Reconf, GetInstance());
     AddBasicConfig("interval", ConfigItem::Reconf, "5");
     #ifdef DEBUG
