@@ -16,5 +16,15 @@ Exemple :
     newconf=default
 
 ## Extension AdvanceConfig
+L'extension AdvanceConfig crée une section par device paramétré dans le fichier de configuration. Chaque paramètre initialisé dans cette extension ajoute une ligne dans la section, sauf pour le nom du device qui est utilisé pour le nom de section.
+
+Exemple :
+
+    [Sauna]
+    source = fragxpl-onewire.sauna:chauffage.
+    unit = HOUR
+    resetperiod = 1
+    resetunit = MONTH
+    savevalue = 0
 
 ## Classe xPLDevCfg
