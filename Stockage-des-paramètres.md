@@ -21,10 +21,26 @@ L'extension AdvanceConfig crée une section par device paramétré dans le fichi
 Exemple :
 
     [Sauna]
-    source = fragxpl-onewire.sauna:chauffage.
+    source = fragxpl-onewire.sauna:chauffage
     unit = HOUR
     resetperiod = 1
     resetunit = MONTH
     savevalue = 0
 
 ## Classe xPLDevCfg
+
+La classe xPLDevCfg hérite de la
+    AddBasicConfig("newconf", ConfigItem::Reconf, GetInstance());
+    AddBasicConfig("interval", ConfigItem::Reconf, "5");
+    #ifdef DEBUG
+    AddBasicConfig("logdestination", ConfigItem::Reconf, "cout");
+    AddBasicConfig("loglevel", ConfigItem::Reconf, "5");
+    #else
+    AddBasicConfig("logdestination", ConfigItem::Reconf, "cerr");
+    AddBasicConfig("loglevel", ConfigItem::Reconf, "2");
+    #endif // DEBUG
+    AddBasicConfig("logmodule", ConfigItem::Option, "");
+    AddBasicConfig("logfunction", ConfigItem::Option, "");
+    AddBasicConfig("group", ConfigItem::Option, 16);
+    AddBasicConfig("filter", ConfigItem::Option, 16);
+    AddBasicConfig("network", ConfigItem::Config, "");
