@@ -29,18 +29,13 @@ Exemple :
 
 ## Classe xPLDevCfg
 
-La classe xPLDevCfg utilise l'extension BasicConfig pour paramétrer 
-    AddBasicConfig("newconf", ConfigItem::Reconf, GetInstance());
-    AddBasicConfig("interval", ConfigItem::Reconf, "5");
-    #ifdef DEBUG
-    AddBasicConfig("logdestination", ConfigItem::Reconf, "cout");
-    AddBasicConfig("loglevel", ConfigItem::Reconf, "5");
-    #else
-    AddBasicConfig("logdestination", ConfigItem::Reconf, "cerr");
-    AddBasicConfig("loglevel", ConfigItem::Reconf, "2");
-    #endif // DEBUG
-    AddBasicConfig("logmodule", ConfigItem::Option, "");
-    AddBasicConfig("logfunction", ConfigItem::Option, "");
-    AddBasicConfig("group", ConfigItem::Option, 16);
-    AddBasicConfig("filter", ConfigItem::Option, 16);
-    AddBasicConfig("network", ConfigItem::Config, "");
+La classe xPLDevCfg utilise l'extension BasicConfig pour paramétrer des informations liées au protocole xPL et des informations de déboggage pour la librairie xPLLib.
+ * newconf : Chaine de caractère permettant de définir le nom de l'instance du module xPL
+ * interval : Entier indiquant le nombre de minute entre chaque message de classe hbeat.
+ * logdestination : Chaine de caractère définissant la destination des logs, soit un fichier soit une sortie standard.
+ * loglevel : Entier permettant de définir le niveau de log (0:Fatal, 1:Error, 2:Warning, 3:Info, 4:Debug, 5:Trace)
+ * logmodule : Pour limiter les logs sur un seul fichier source
+ * logfunction : Pour limiter les logs sur une seule fonction
+ * group : Le module xPL peut-être associé au maximum à 16 groupes.
+ * filter : Le module xPL peut appliqué au maximum 16 filtres sur les messages reçus.
+ * network : Nom de l'interface réseau, pratique sous linux si différent de `etc`.
