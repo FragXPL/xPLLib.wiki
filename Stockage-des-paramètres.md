@@ -7,6 +7,12 @@ Par exemple, le fichier de configuation pour le module `fragxpl-chrono.default` 
 * `/home/lambda/.fragxpl\chrono.conf` sous linux
 
 ## Extension BasicConfig
+L'extension BasicConfig crée une section xPL dans le fichier de configuration. Chaque paramètre initialisé dans cette extension ajoute une ligne dans la section.
+
+Exemple :
+    [xPL]
+    interval=10
+    newconf=default
 
 ## Extension AdvanceConfig
 
