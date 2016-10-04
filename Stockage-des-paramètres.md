@@ -10,6 +10,7 @@ Par exemple, le fichier de configuation pour le module `fragxpl-chrono.default` 
 L'extension BasicConfig crée une section xPL dans le fichier de configuration. Chaque paramètre initialisé dans cette extension ajoute une ligne dans la section.
 
 Exemple :
+
     [xPL]
     interval=10
     newconf=default
