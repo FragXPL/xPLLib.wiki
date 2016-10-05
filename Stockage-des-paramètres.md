@@ -39,3 +39,5 @@ La classe xPLDevCfg utilise l'extension BasicConfig pour paramétrer des informa
  * group : Le module xPL peut-être associé au maximum à 16 groupes.
  * filter : Le module xPL peut appliqué au maximum 16 filtres sur les messages reçus.
  * network : Nom de l'interface réseau, pratique sous linux si différent de `etc`.
+
+Pour plus d'informations sur cette classe, consulter le chapitre "Classe xPLDevCfg" du [wiki de la librairie xPLLib](https://github.com/FragJage/xPLLib/wiki).
