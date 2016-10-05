@@ -59,12 +59,15 @@ xPLLib est fournie avec plusieurs extensions prêtes à l'emploi.
 Cette extension gère tous les messages nécessaires pour les capteurs (classe sensor.basic), il suffit de lui fournir la liste des capteurs, leur types et leurs valeurs via les méthodes ...
 
 ## BasicConfig
-Cette extension permet de gérer les messages de class config afin de paramétrer votre application. Les paramètres sont enregistrés ([voir la page Stockage des paramètres](https://github.com/FragJage/xPLLib/wiki/Stockage-des-param%C3%A8tres)) pour être réutilisés au démarrage de l'application.
+Cette extension permet de gérer les messages de classe config afin de paramétrer votre application. Les paramètres sont enregistrés ([voir la page Stockage des paramètres](https://github.com/FragJage/xPLLib/wiki/Stockage-des-param%C3%A8tres)) pour être réutilisés au démarrage de l'application.
 La méthode `AddBasicConfig` permet de lui donner les différents paramètres à gérer, la méthode `SetCallBackConfig` permet de définir la classe qui sera appelée à chaque modification de paramètres pour reconfigurer l'application. Cette dernière classe utilisera la méthode `GetConfigItem` pour retrouver les valeurs configurées.
 
 Il y a exemple d'implémentation de cette extension dans [la classe `xPLDevCfg` de xPLLib](https://github.com/FragJage/xPLLib/blob/master/src/xPLDevCfg.cpp).
 
 ## AdvanceConfig
+Cette extension permet de gérer les messages de classe advanceconfig, ce n'est pas une classe standard de messages XPL. Elle fonction sur le même principe que l'extension BasicConfig, mais au lieu de configurer les paramètres globaux de l'application, elle configure les devices gérés par l'application. Par exemple, pour xPLThermostat, cette extension permet de configurer les thermostats du daemon. Les messages xPL de classe config ne peuvent pas être utilisés car ils ne peuvent pas traiter une liste de plusieurs propriétés.
+
+Retrouver un exemple d'implémentation de cette extension dans [le projet `xPLChrono`](https://github.com/FragJage/xPLChrono/blob/master/src/xPLChrono.cpp).
 
 # Classe xPLDevCfg
 La classe `xPLDevCfg` est une classe qui hérite de `xPLDevise` et implémente l'extension `BasicConfig` afin de paramétrer des informations liées au protocole xPL et des informations de déboggage. Tout les éléments de paramétrage sont décrit sur [la page Stockage des paramètres](https://github.com/FragJage/xPLLib/wiki/Stockage-des-param%C3%A8tres).
