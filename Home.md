@@ -58,6 +58,8 @@ xPLLib est fournie avec plusieurs extensions prêtes à l'emploi.
 ## Sensors
 Cette extension gère tous les messages nécessaires pour les capteurs (classe sensor.basic), il suffit de lui fournir la liste des capteurs, leur types et leurs valeurs via les méthodes ...
 
+Il y a exemple d'implémentation de cette extension dans [le projet `xPLFictif`](https://github.com/FragJage/xPLFictif/blob/master/src/xPLFictif.cpp).
+
 ## BasicConfig
 Cette extension permet de gérer les messages de classe config afin de paramétrer votre application. Les paramètres sont enregistrés ([voir la page Stockage des paramètres](https://github.com/FragJage/xPLLib/wiki/Stockage-des-param%C3%A8tres)) pour être réutilisés au démarrage de l'application.
 La méthode `AddBasicConfig` permet de lui donner les différents paramètres à gérer, la méthode `SetCallBackConfig` permet de définir la classe qui sera appelée à chaque modification de paramètres pour reconfigurer l'application. Cette dernière classe utilisera la méthode `GetConfigItem` pour retrouver les valeurs configurées.
