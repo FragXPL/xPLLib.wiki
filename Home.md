@@ -65,7 +65,7 @@ La méthode `AddBasicConfig` permet de lui donner les différents paramètres à
 Il y a exemple d'implémentation de cette extension dans [la classe `xPLDevCfg` de xPLLib](https://github.com/FragJage/xPLLib/blob/master/src/xPLDevCfg.cpp).
 
 ## AdvanceConfig
-Cette extension permet de gérer les messages de classe advanceconfig, ce n'est pas une classe standard de messages XPL. Elle fonction sur le même principe que l'extension BasicConfig, mais au lieu de configurer les paramètres globaux de l'application, elle configure les devices gérés par l'application. Par exemple, pour xPLThermostat, cette extension permet de configurer les thermostats du daemon. Les messages xPL de classe config ne peuvent pas être utilisés car ils ne peuvent pas traiter une liste de plusieurs propriétés.
+Cette extension permet de gérer les messages de classe advanceconfig, ce n'est pas une classe standard de messages XPL. Elle fonction sur le même principe que l'extension BasicConfig, mais au lieu de configurer les paramètres globaux de l'application, elle configure les devices gérés par l'application. Par exemple, pour xPLThermostat, cette extension permet de configurer les différents thermostats du daemon. Les messages xPL de classe config ne peuvent pas être utilisés car ils ne peuvent pas traiter une liste de plusieurs propriétés.
 
 Retrouver un exemple d'implémentation de cette extension dans [le projet `xPLChrono`](https://github.com/FragJage/xPLChrono/blob/master/src/xPLChrono.cpp).
 
