@@ -57,6 +57,7 @@ xPLLib est fournie avec plusieurs extensions prêtes à l'emploi.
 
 ## Sensors
 Cette extension gère tous les messages nécessaires pour les capteurs (classe sensor.basic), il suffit de lui fournir la liste des capteurs, leur types et leurs valeurs via les méthodes ...
+... Refactoring en cours car les noms des méthodes ne sont pas judicieuses/intuitives ...
 
 Il y a exemple d'implémentation de cette extension dans [le projet `xPLFictif`](https://github.com/FragJage/xPLFictif/blob/master/src/xPLFictif.cpp).
 
