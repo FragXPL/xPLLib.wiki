@@ -9,7 +9,8 @@ xPLLib est déjà utilisée dans plusieurs projets :
 * [xPLCalcul](https://github.com/FragJage/xPLCalcul), effectue des calculs
 * [xPLFictif](https://github.com/FragJage/xPLFictif), crée des devices fictifs
 * [xPLOwfs](https://github.com/FragJage/xPLOwfs), tous vos capteurs 1-wire sur le réseau xPL
-* [xPLCron](https://github.com/FragJage/xPLCron), le célèbre cron version xPL
+* [xPLCron](https://github.com/FragJage/xPLCron), le célèbre cron (planificateur de tâche) version xPL
+* [xPLDatabase](https://github.com/FragJage/xPLDatabase), mémorise les valeurs des devices xPL
 
 # Mise en oeuvre
 Copier le contenu du dossier src dans votre projet
